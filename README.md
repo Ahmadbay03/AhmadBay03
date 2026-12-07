@@ -1,7 +1,7 @@
 ## Hi, I'm Ahmad 👋
 
 # 💫 About Me:
-👨‍💻 I'm a junior software engineer<br>😌 Clean code comforts my soul<br>🤖 Research, Design, then Build<br>📍 Based in Amman, Jordan - Dubai, UAE
+👨‍💻 Mid-Level software engineer<br>😌 Clean code comforts my soul<br>🤖 Research, Design, then Build<br>📍 Based in Amman, Jordan - Dubai, UAE
 
 
 ## 🌐 Socials:
